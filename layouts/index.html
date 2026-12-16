@@ -160,7 +160,7 @@
   <script id="fab-academy-data" type="application/json">
 {{ $weeks := slice }}
 
-{{ range sort (where .Site.RegularPages "Section" "assignments") "Params.week" }}
+{{ range sort (where (where .Site.RegularPages "Section" "assignments") "Params.week" "!=" nil) "Params.week" }}
   {{ $week := dict
     "num" (printf "%02d" .Params.week)
     "date" (.Date.Format "Jan 02, 2006")

@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Fab Academy 2026 · Doruk Ersoy</title>
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,8 +20,10 @@
 
     {{ block "main" . }}{{ end }}
 
+    {{ if .IsHome }}
     {{ $js := resources.Get "js/main.js" }}
     <script src="{{ $js.RelPermalink }}"></script>
+    {{ end }}
 
 </body>
 

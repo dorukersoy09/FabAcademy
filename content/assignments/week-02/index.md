@@ -1,7 +1,7 @@
 ---
-title: "Principles and Practices"
-week: 1
-date: 2026-09-29
-status: "done"
+title: "Computer-Aided Design"
+week: 2
+date: 2026-12-01
+status: "pending"
 ---
 # Week 2 - coming soon

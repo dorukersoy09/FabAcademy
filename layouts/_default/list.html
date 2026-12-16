@@ -1,0 +1,22 @@
+{{ define "main" }}
+<div class="noise" aria-hidden="true"></div>
+<article class="page-doc">
+  <div class="details-bar">
+    <a href="{{ "" | relURL }}">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 3L5 8l5 5"/></svg>
+      Back to index
+    </a>
+  </div>
+  <div class="doc">
+    <h1 class="doc-title">{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+    {{ with .Pages }}
+    <ul class="page-list">
+      {{ range .ByParam "week" }}
+      <li><a href="{{ .RelPermalink }}">{{ with .Params.week }}<span>{{ printf "%02d" . }}</span>{{ end }}{{ .Title }}</a></li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

@@ -27,6 +27,8 @@ I did not have Homebrew installed, so I installed it using the following command
 
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
 After installing Homebrew, I installed Git:
 
 ```
