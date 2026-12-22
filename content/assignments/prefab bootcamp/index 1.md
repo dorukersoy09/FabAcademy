@@ -1,7 +1,7 @@
 ---
-title: "Principles and Practices"
-week: 1
-date: 2026-09-29
+title: "Fab Bootcamp"
+week: 0
+date: 2026-12-17
 status: "done"
 ---
 i first opened a new onshape document

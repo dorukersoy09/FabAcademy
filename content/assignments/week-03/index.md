@@ -1,7 +1,7 @@
 ---
-title: "Principles and Practices"
-week: 1
-date: 2026-09-29
+title: "Computer-Controlled Cutting"
+week: 3
+date: 2026-11-02
 status: "done"
 ---
 ---

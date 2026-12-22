@@ -1,3 +1,18 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://dorukersoy09.github.io/FabAcademy/'
 languageCode = 'en-us'
 title = 'Fab Academy 2026 · Doruk Ersoy'
+
+# The content/ folder is also an Obsidian vault: don't publish Obsidian's own files.
+ignoreFiles = ['\.obsidian/', '\.trash/', '\.canvas$']
+
+[markup.goldmark.renderer]
+  unsafe = true     # allow raw HTML (iframes, <video>, etc.) written in notes
+  hardWraps = true  # a single line break starts a new line, like in Obsidian
+
+[markup.highlight]
+  style = 'github-dark'
+  noClasses = true
+
+[markup.tableOfContents]
+  startLevel = 1
+  endLevel = 3

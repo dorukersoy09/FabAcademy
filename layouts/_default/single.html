@@ -1,0 +1,42 @@
+{{ define "main" }}
+<div class="noise" aria-hidden="true"></div>
+<article class="page-doc">
+  <div class="details-bar">
+    <a href="{{ "" | relURL }}{{ if isset .Params "week" }}#week-{{ printf "%02d" .Params.week }}{{ end }}">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 3L5 8l5 5"/></svg>
+      Back to index
+    </a>
+    {{ if isset .Params "week" }}<span class="bar-label">Week {{ printf "%02d" .Params.week }}</span>{{ end }}
+  </div>
+  <div class="doc">
+    {{ if isset .Params "week" }}<div class="doc-badge">Week {{ printf "%02d" .Params.week }}</div>{{ end }}
+    <h1 class="doc-title">{{ .Title }}</h1>
+    {{ if not .Date.IsZero }}<p class="doc-date">{{ .Date.Format "Jan 02, 2006" }}</p>{{ end }}
+
+    {{ if gt (len .TableOfContents) 80 }}
+    <details class="toc" open>
+      <summary>Contents</summary>
+      {{ .TableOfContents }}
+    </details>
+    {{ end }}
+
+    <div class="prose">
+      {{ .Content }}
+    </div>
+
+    {{ if and (eq .Section "assignments") (isset .Params "week") }}
+    {{ $weeks := sort (where (where site.RegularPages "Section" "assignments") "Params.week" "!=" nil) "Params.week" }}
+    {{ $prev := "" }}{{ $next := "" }}{{ $found := false }}
+    {{ range $weeks }}
+      {{ if $found }}{{ if not $next }}{{ $next = . }}{{ end }}
+      {{ else if eq .RelPermalink $.RelPermalink }}{{ $found = true }}
+      {{ else }}{{ $prev = . }}{{ end }}
+    {{ end }}
+    <nav class="doc-foot">
+      {{ with $prev }}<a href="{{ .RelPermalink }}"><small>Previous week</small><strong>{{ .Title }}</strong></a>{{ else }}<span></span>{{ end }}
+      {{ with $next }}<a class="next" href="{{ .RelPermalink }}"><small>Next week</small><strong>{{ .Title }}</strong></a>{{ end }}
+    </nav>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

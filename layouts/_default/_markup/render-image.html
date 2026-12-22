@@ -1,0 +1,11 @@
+{{- $src := .Destination -}}
+{{- if not (or (hasPrefix $src "http") (hasPrefix $src "/") (hasPrefix $src "data:")) -}}
+  {{- with .Page.Resources.GetMatch $src -}}{{ $src = .RelPermalink }}{{- else -}}{{ $src = $src | relURL }}{{- end -}}
+{{- else if hasPrefix $src "/" -}}
+  {{- $src = strings.TrimPrefix "/" $src | relURL -}}
+{{- end -}}
+{{- if or (strings.HasSuffix (lower $src) ".mp4") (strings.HasSuffix (lower $src) ".mov") (strings.HasSuffix (lower $src) ".webm") -}}
+<video src="{{ $src }}" controls playsinline preload="metadata"></video>
+{{- else -}}
+<img src="{{ $src }}" alt="{{ .Text }}" loading="lazy"{{ with .Title }} {{ if findRE `^\d+$` . }}width="{{ . }}"{{ else }}title="{{ . }}"{{ end }}{{ end }}>
+{{- end -}}
