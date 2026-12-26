@@ -22,13 +22,13 @@ To trace the image, I used **Path → Trace Bitmap → Edge Detection**. This he
 
 I prepared the different colored parts of the design so they could be cut from vinyl and assembled into the final sticker.
 
-![Sports club logo design in Inkscape](<images/Screenshot 2026-10-26 at 19.09.53.png>)
+![Sports club logo design in Inkscape|375](<images/Screenshot 2026-10-26 at 19.09.53.png>)
 
 *Figure 2: Working on the sports club logo design in Inkscape.*
-![Sports club logo design in Inkscape](<images/Screenshot 2026-10-26 at 19.10.16.png>)
+![Sports club logo design in Inkscape|228](<images/Screenshot 2026-10-26 at 19.10.16.png>)
 
 *Figure 3: Another stage of preparing the logo design in Inkscape.*
-![Screenshot of my sports club logo design in Inkscape](<images/Screenshot 2026-10-26 at 19.12.07.png>)
+![Screenshot of my sports club logo design in Inkscape|359](<images/Screenshot 2026-10-26 at 19.12.07.png>)
 
 *Figure 1: Tracing and preparing the sports club logo in Inkscape.*
 
@@ -44,17 +44,17 @@ After correcting this mistake, I cut the different colored vinyl pieces that wou
 
 This experience taught me to check the material before starting a cutting job rather than discovering a mismatch after the material has already been cut.
 
-![Inkscape tracing process](<images/Screenshot 2026-11-02 at 13.28.57.png>)
+![Inkscape tracing process|386](<images/Screenshot 2026-11-02 at 13.28.57.png>)
 
 
-![Cricut logo preparation](<images/Screenshot 2026-11-02 at 13.29.45.png>)
+![Cricut logo preparation|387](<images/Screenshot 2026-11-02 at 13.29.45.png>)
 
 
-![Cricut cutting preparation](<images/Screenshot 2026-11-02 at 13.31.55.png>)
+![Cricut cutting preparation|393](<images/Screenshot 2026-11-02 at 13.31.55.png>)
 
-![Cricut vinyl cutting process|647](<images/Screenshot 2026-11-02 at 13.32.57.png>)
+![Cricut vinyl cutting process|385](<images/Screenshot 2026-11-02 at 13.32.57.png>)
 
-![Cricut cutting process|655](<images/Screenshot 2026-11-02 at 13.32.12.png>)
+![Cricut cutting process|385](<images/Screenshot 2026-11-02 at 13.32.12.png>)
 
 
 _Figure 2: Cutting the colored vinyl pieces for the sticker._
@@ -67,14 +67,14 @@ I used transfer paper to move the assembled design onto its final surface. Durin
 
 This was one of the most challenging parts of the assignment. It showed me that even when a design has been prepared and cut, the final result still depends on careful assembly and transfer.
 
-![Cricut vinyl cutting process](<images/Screenshot 2026-11-02 at 13.32.26.png>)
+![Cricut vinyl cutting process|397](<images/Screenshot 2026-11-02 at 13.32.26.png>)
 
 
-![Cricut vinyl cutting process](<images/Screenshot 2026-11-02 at 13.32.40.png>)
+![Cricut vinyl cutting process|396](<images/Screenshot 2026-11-02 at 13.32.40.png>)
 
-![Cricut vinyl cutting process](<images/Screenshot 2026-11-02 at 13.33.22.png>)
+![Cricut vinyl cutting process|420](<images/Screenshot 2026-11-02 at 13.33.22.png>)
 
-![Cricut vinyl cutting process](<images/Screenshot 2026-11-02 at 13.33.10.png>)
+![Cricut vinyl cutting process|445](<images/Screenshot 2026-11-02 at 13.33.10.png>)
 
 
 
@@ -87,7 +87,7 @@ After correcting the material selection and carefully assembling and transferrin
 The project took me through the complete process of turning a digital logo into a physical object, from preparing the image in Inkscape to cutting, assembling, and applying the vinyl.
 
 
-![Cricut logo preparation](<images/Screenshot 2026-11-02 at 13.31.40.png>)
+![Cricut logo preparation|436](<images/Screenshot 2026-11-02 at 13.31.40.png>)
 
 _Figure 4: The completed sports club sticker._
 
